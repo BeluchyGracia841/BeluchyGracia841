@@ -7,8 +7,9 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-henna-one-62.vercel.app"><b>Voir mon portfolio</b></a> ·
   <a href="https://meridian-trading-journal-rosy.vercel.app">Essayer Meridian</a> ·
   <a href="https://github.com/BeluchyGracia841/Meridian-Trading-Journal">Voir le code</a>
 </p>
 
-<!-- LIENS : quand ton portfolio sera sur Vercel, on ajoutera ici Portfolio et LinkedIn. -->
+<!-- LIENS : LinkedIn pourra être ajouté ici. -->
