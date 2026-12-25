@@ -25,7 +25,7 @@ jobs:
       - name: Habiller le serpent
         run: |
           sudo chown -R "$USER" dist
-          sed -i -E '1s|<svg viewBox="[^"]*" width="[^"]*" height="[^"]*"([^>]*)>|<svg viewBox="-36 -100 920 285" width="920" height="285"\1><rect x="-100" y="-200" width="2000" height="1000" fill="#0d1321"/><text x="13" y="-42" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#fff">Contributions</text>|' dist/snake.svg
+          sed -i -E '1s|<svg viewBox="[^"]*" width="[^"]*" height="[^"]*"([^>]*)>|<svg viewBox="-36 -56 920 216" width="920" height="216"\1><rect x="-100" y="-200" width="2000" height="1000" fill="#0d1321"/><text x="13" y="-26" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#fff">Contributions</text>|' dist/snake.svg
           grep -q 'Contributions</text>' dist/snake.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
