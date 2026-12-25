@@ -19,8 +19,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=#ffb454&color_dots=#1b2942,#1f5673,#2a86a3,#5ccfe6,#a6e08a
+
+      # Ajoute le fond sombre et le titre pour prolonger les autres panneaux
+      - name: Habiller le serpent
+        run: |
+          sudo chown -R "$USER" dist
+          sed -i -E '1s|<svg viewBox="[^"]*" width="[^"]*" height="[^"]*"([^>]*)>|<svg viewBox="-36 -100 920 285" width="920" height="285"\1><rect x="-100" y="-200" width="2000" height="1000" fill="#0d1321"/><text x="13" y="-42" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#fff">Contributions</text>|' dist/snake.svg
+          grep -q 'Contributions</text>' dist/snake.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
